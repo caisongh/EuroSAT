@@ -1,0 +1,11 @@
+,AnnualCrop,Forest,HerbaceousVegetation,Highway,Industrial,Pasture,PermanentCrop,Residential,River,SeaLake
+AnnualCrop,235,3,27,28,17,12,51,38,23,5
+Forest,1,399,2,1,0,18,0,2,6,18
+HerbaceousVegetation,33,1,163,25,9,4,86,97,12,6
+Highway,33,28,30,81,13,22,30,73,63,1
+Industrial,6,0,3,3,293,0,9,66,0,0
+Pasture,9,39,8,19,0,123,9,6,45,10
+PermanentCrop,62,1,47,28,9,6,169,45,15,0
+Residential,14,0,21,31,29,0,32,291,10,2
+River,11,61,16,34,8,36,0,34,207,13
+SeaLake,0,59,2,0,1,48,1,29,19,315
